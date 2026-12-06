@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BersihKilat Laundry - Jemput, Cuci Wangi, & Antar Rapi Bojonggede</title>
+  <meta name="description" content="Layanan laundry kiloan & satuan terdekat di Jl. Garuda Raya, Bojonggede, Kab. Bogor. 1 mesin 1 pelanggan, gratis antar-jemput radius 5 km, tersedia layanan Express 4 jam." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out, padding 0.3s ease;
+    }
+    .faq-item.active .faq-answer {
+      max-height: 220px;
+      padding-top: 0.75rem;
+      padding-bottom: 1.25rem;
+    }
+    .faq-item.active .faq-icon {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-sky-600 selection:text-white">
+
+  <!-- Sticky Navbar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-xl bg-sky-600 text-white flex items-center justify-center shadow-sm group-hover:bg-sky-700 transition">
+          <i data-lucide="sparkles" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <span class="font-extrabold text-lg tracking-tight text-slate-900">Bersih<span class="text-sky-600">Kilat</span></span>
+          <span class="block text-[10px] font-medium text-slate-500 -mt-1">Laundry & Dry Clean</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+        <a href="#layanan" class="hover:text-sky-600 transition">Keunggulan</a>
+        <a href="#harga" class="hover:text-sky-600 transition">Daftar Harga</a>
+        <a href="#kalkulator" class="hover:text-sky-600 transition">Kalkulator</a>
+        <a href="#cara-order" class="hover:text-sky-600 transition">Cara Order</a>
+        <a href="#faq" class="hover:text-sky-600 transition">FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="https://wa.me/6281919206123?text=Halo%20BersihKilat%20Laundry,%20saya%20mau%20pesan%20layanan%20jemput%20cucian." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-sky-600 hover:bg-sky-700 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-full shadow-sm hover:shadow transition">
+          <i data-lucide="truck" class="w-4 h-4"></i>
+          <span>Pesan Antar-Jemput</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-sky-50 via-white to-slate-50 pt-10 pb-16 sm:pt-16 sm:pb-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 bg-teal-50 border border-teal-200 text-teal-800 text-xs font-bold px-3.5 py-1.5 rounded-full mb-5">
+            <span class="w-2 h-2 rounded-full bg-teal-500 animate-pulse"></span>
+            Gratis Antar-Jemput Radius 5 KM (Bojonggede & Sekitarnya)
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 leading-tight tracking-tight mb-5">
+            Cucian Numpuk? Kami Jemput, <span class="text-sky-600">Cuci Wangi</span>, dan Antar Rapi!
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
+            Solusi laundry higienis di <strong class="text-slate-800">Jl. Garuda Raya, Bojonggede</strong>. Menggunakan sistem <strong class="text-slate-800">1 mesin 1 pelanggan</strong> (tidak dicampur), parfum premium tahan lama, serta garansi setrika uap rapi siap masuk lemari.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 mb-8">
+            <a href="https://wa.me/6281919206123?text=Halo%20BersihKilat%20Laundry,%20mohon%20info%20dan%20jadwal%20jemput%20laundry%20hari%20ini." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base px-7 py-4 rounded-2xl shadow-lg shadow-emerald-600/20 hover:-translate-y-0.5 transition">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              <span>Chat WhatsApp & Jemput Sekarang</span>
+            </a>
+            <a href="#kalkulator" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-slate-800 font-bold text-base px-6 py-4 rounded-2xl border border-slate-200 transition">
+              <i data-lucide="calculator" class="w-5 h-5 text-sky-600"></i>
+              <span>Hitung Estimasi Biaya</span>
+            </a>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-slate-200/80 max-w-xl mx-auto lg:mx-0">
+            <div>
+              <div class="flex items-center justify-center lg:justify-start gap-1 text-amber-500 font-extrabold text-lg sm:text-xl">
+                <i data-lucide="star" class="w-5 h-5 fill-amber-400"></i>
+                <span>4.9/5</span>
+              </div>
+              <p class="text-xs text-slate-500 mt-0.5">Rating Warga Lokal</p>
+            </div>
+            <div>
+              <div class="font-extrabold text-lg sm:text-xl text-sky-700">4 Jam</div>
+              <p class="text-xs text-slate-500 mt-0.5">Layanan Kilat Express</p>
+            </div>
+            <div>
+              <div class="font-extrabold text-lg sm:text-xl text-teal-600">100%</div>
+              <p class="text-xs text-slate-500 mt-0.5">1 Mesin 1 Pelanggan</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-200/70 border border-slate-100 relative">
+            <div class="absolute -top-3.5 right-6 bg-amber-400 text-slate-950 text-xs font-extrabold px-3.5 py-1 rounded-full shadow">
+              Buka Tiap Hari 07.00 – 21.00
+            </div>
+
+            <div class="flex items-center gap-3.5 pb-5 mb-5 border-b border-slate-100">
+              <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center shrink-0">
+                <i data-lucide="shirt" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h2 class="font-bold text-slate-900 text-lg">Standar Higienis BersihKilat</h2>
+                <p class="text-xs text-slate-500">Timbang digital transparan di depan Anda</p>
+              </div>
+            </div>
+
+            <ul class="space-y-4 text-sm">
+              <li class="flex items-start gap-3">
+                <div class="w-6 h-6 rounded-full bg-teal-100 text-teal-700 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                </div>
+                <div>
+                  <span class="font-bold text-slate-800 block">Pisah Pakaian Putih & Berwarna</span>
+                  <span class="text-slate-500 text-xs">Mencegah risiko kelunturan dan menjaga kecerahan kain.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-6 h-6 rounded-full bg-teal-100 text-teal-700 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                </div>
+                <div>
+                  <span class="font-bold text-slate-800 block">Setrika Uap Boiler Anti-Gosong</span>
+                  <span class="text-slate-500 text-xs">Aman untuk bahan halus, kemeja kerja, hingga gamis.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-6 h-6 rounded-full bg-teal-100 text-teal-700 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                </div>
+                <div>
+                  <span class="font-bold text-slate-800 block">Pilihan 4 Aroma Parfum Premium</span>
+                  <span class="text-slate-500 text-xs">Sakura, Ocean Fresh, Downy Mystique, & Baby Soft.</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="mt-6 pt-5 border-t border-slate-100 bg-sky-50/70 rounded-2xl p-4 flex items-center justify-between gap-3">
+              <div>
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-sky-700 block">Mulai Dari</span>
+                <span class="text-xl font-extrabold text-slate-900">Rp 5.000<span class="text-xs font-medium text-slate-500">/kg</span></span>
+              </div>
+              <a href="#harga" class="text-xs font-bold text-sky-700 bg-white hover:bg-sky-600 hover:text-white px-4 py-2.5 rounded-xl border border-sky-200 transition">
+                Lihat Semua Paket &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Keunggulan Section -->
+  <section id="layanan" class="py-16 sm:py-20 bg-white border-y border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-sky-600">Kenapa Memilih Kami</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Bersih Maksimal, Tanpa Khawatir Tertukar</h2>
+        <p class="text-sm sm:text-base text-slate-600 mt-2">Kami merawat setiap helai pakaian Anda dengan standar kebersihan dan ketelitian tinggi.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-sky-300 hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-2xl bg-sky-600 text-white flex items-center justify-center mb-4">
+            <i data-lucide="shield-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">1 Mesin 1 Pelanggan</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Pakaian Anda dicuci terpisah dalam satu mesin khusus. Lebih higienis dan zero risiko tertukar.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-sky-300 hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-2xl bg-teal-500 text-white flex items-center justify-center mb-4">
+            <i data-lucide="droplets" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">Deterjen & Parfum Premium</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Formulasi ramah lingkungan, lembut di kulit sensitif maupun baju bayi, dengan wangi tahan berhari-hari.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-sky-300 hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-2xl bg-amber-500 text-white flex items-center justify-center mb-4">
+            <i data-lucide="zap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">Layanan Express 4 Jam</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Butuh seragam kerja atau baju acara mendadak? Layanan kilat kami siap beres dalam hitungan jam.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-sky-300 hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-2xl bg-blue-700 text-white flex items-center justify-center mb-4">
+            <i data-lucide="award" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">Garansi Cuci Ulang</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Jika hasil cucian kurang bersih atau kurang wangi saat diterima, kami cuci dan setrika ulang 100% gratis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Daftar Harga Section -->
+  <section id="harga" class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-sky-600">Harga Jujur & Transparan</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Pilihan Paket Laundry Sesuai Kebutuhan</h2>
+        <p class="text-sm sm:text-base text-slate-600 mt-2">Sudah termasuk plastik packing rapi, parfum pilihan, dan gratis antar-jemput minimal 3 kg.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Paket 1 -->
+        <div class="bg-white rounded-3xl p-6 border-2 border-sky-600 shadow-lg relative flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-sky-600 text-white text-[11px] font-bold px-3 py-1 rounded-full mb-3">Paling Laris</span>
+            <h3 class="font-extrabold text-xl text-slate-900">Cuci Komplit Reguler</h3>
+            <p class="text-xs text-slate-500 mt-1">Estimasi selesai 2 hari (48 jam)</p>
+            <div class="my-5 pb-5 border-b border-slate-100">
+              <span class="text-3xl font-extrabold text-slate-900">Rp 7.000</span>
+              <span class="text-sm font-medium text-slate-500">/ kg</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Cuci + Kering Mesin</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Setrika Uap & Lipat Rapi</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Parfum Premium Tahan Lama</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Gratis Jemput & Antar</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/6281919206123?text=Halo%20BersihKilat%20Laundry,%20saya%20ingin%20pesan%20paket%20*Cuci%20Komplit%20Reguler%20(Rp%207.000/kg)*." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-700 text-white font-bold text-sm py-3.5 px-4 rounded-xl transition">
+            <span>Pesan Paket Ini</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- Paket 2 -->
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-amber-100 text-amber-800 text-[11px] font-bold px-3 py-1 rounded-full mb-3">Super Cepat</span>
+            <h3 class="font-extrabold text-xl text-slate-900">Cuci Komplit Express</h3>
+            <p class="text-xs text-slate-500 mt-1">Estimasi selesai 4 – 6 jam</p>
+            <div class="my-5 pb-5 border-b border-slate-100">
+              <span class="text-3xl font-extrabold text-slate-900">Rp 12.000</span>
+              <span class="text-sm font-medium text-slate-500">/ kg</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Prioritas Pengerjaan Kilat</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Cuci + Kering + Setrika Uap</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Cocok untuk Darurat/Travel</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Gratis Jemput & Antar</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/6281919206123?text=Halo%20BersihKilat%20Laundry,%20saya%20ingin%20pesan%20paket%20*Cuci%20Komplit%20Express%20(Rp%2012.000/kg)*." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-sky-600 text-white font-bold text-sm py-3.5 px-4 rounded-xl transition">
+            <span>Pesan Paket Ini</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- Paket 3 -->
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-teal-100 text-teal-800 text-[11px] font-bold px-3 py-1 rounded-full mb-3">Perawatan Khusus</span>
+            <h3 class="font-extrabold text-xl text-slate-900">Cuci Satuan</h3>
+            <p class="text-xs text-slate-500 mt-1">Bedcover, Jas, Kebaya, Sepatu</p>
+            <div class="my-5 pb-5 border-b border-slate-100">
+              <span class="text-xs font-semibold text-slate-500 block">Mulai dari</span>
+              <span class="text-3xl font-extrabold text-slate-900">Rp 15.000</span>
+              <span class="text-sm font-medium text-slate-500">/ pcs</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Bedcover & Selimut Tebal</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Jas, Blazer, & Kebaya</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Boneka & Tas Ransel</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Deep Clean Sepatu</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/6281919206123?text=Halo%20BersihKilat%20Laundry,%20saya%20ingin%20pesan%20paket%20*Cuci%20Satuan%20(Bedcover/Jas/Sepatu)*." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-sky-600 text-white font-bold text-sm py-3.5 px-4 rounded-xl transition">
+            <span>Pesan Paket Ini</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- Paket 4 -->
+        <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-slate-100 text-slate-700 text-[11px] font-bold px-3 py-1 rounded-full mb-3">Hemat Waktu</span>
+            <h3 class="font-extrabold text-xl text-slate-900">Setrika Saja</h3>
+            <p class="text-xs text-slate-500 mt-1">Estimasi selesai 1 – 2 hari</p>
+            <div class="my-5 pb-5 border-b border-slate-100">
+              <span class="text-3xl font-extrabold text-slate-900">Rp 5.000</span>
+              <span class="text-sm font-medium text-slate-500">/ kg</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Setrika Uap Licin & Rapi</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Sudah Termasuk Pelicin & Parfum</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Packing Plastik Rapi</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0"></i> Gratis Jemput & Antar</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/6281919206123?text=Halo%20BersihKilat%20Laundry,%20saya%20ingin%20pesan%20paket%20*Setrika%20Saja%20(Rp%205.000/kg)*." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-sky-600 text-white font-bold text-sm py-3.5 px-4 rounded-xl transition">
+            <span>Pesan Paket Ini</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kalkulator Estimasi Section -->
+  <section id="kalkulator" class="py-16 sm:py-20 bg-white border-y border-slate-200/70">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="bg-gradient-to-br from-sky-700 to-blue-800 rounded-3xl p-6 sm:p-10 text-white shadow-xl">
+        <div class="grid md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-6">
+            <span class="inline-block bg-white/15 text-sky-100 text-xs font-bold px-3 py-1 rounded-full mb-3">Simulasi Biaya Instan</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight mb-3">Hitung Estimasi Biaya Laundry Anda</h2>
+            <p class="text-sm text-sky-100 leading-relaxed mb-4">
+              Pilih jenis layanan dan masukkan perkiraan berat cucian. Berat pasti akan ditimbang ulang secara transparan oleh kurir kami saat penjemputan.
+            </p>
+            <div class="flex items-center gap-2 text-xs text-amber-300 font-semibold">
+              <i data-lucide="info" class="w-4 h-4 shrink-0"></i>
+              <span>Gratis antar-jemput untuk order minimal 3 kg!</span>
+            </div>
+          </div>
+
+          <div class="md:col-span-6 bg-white text-slate-800 rounded-2xl p-6 shadow-lg">
+            <div class="space-y-4">
+              <div>
+                <label for="calc-service" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Pilih Paket Layanan</label>
+                <select id="calc-service" class="w-full rounded-xl border border-slate-300 px-3.5 py-3 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-600">
+                  <option value="7000" data-name="Cuci Komplit Reguler">Cuci Komplit Reguler (Rp 7.000/kg)</option>
+                  <option value="12000" data-name="Cuci Komplit Express">Cuci Komplit Express (Rp 12.000/kg)</option>
+                  <option value="5000" data-name="Setrika Saja">Setrika Saja (Rp 5.000/kg)</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="calc-weight" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Perkiraan Berat (kg)</label>
+                <div class="flex items-center gap-2">
+                  <button type="button" id="btn-minus" aria-label="Kurangi berat" class="w-11 h-11 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold text-lg text-slate-700 transition">-</button>
+                  <input type="number" id="calc-weight" value="3" min="1" max="100" step="1" class="w-full text-center rounded-xl border border-slate-300 py-2.5 text-base font-extrabold text-slate-900 focus:outline-none focus:ring-2 focus:ring-sky-600" />
+                  <button type="button" id="btn-plus" aria-label="Tambah berat" class="w-11 h-11 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold text-lg text-slate-700 transition">+</button>
+                </div>
+              </div>
+
+              <div class="bg-sky-50 rounded-xl p-4 border border-sky-100 flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-semibold text-slate-500 block">Estimasi Total</span>
+                  <span id="calc-total" class="text-2xl font-extrabold text-sky-700">Rp 21.000</span>
+                </div>
+                <span id="calc-delivery-badge" class="text-[11px] font-bold bg-teal-100 text-teal-800 px-2.5 py-1 rounded-lg">Gratis Ongkir</span>
+              </div>
+
+              <a id="calc-wa-btn" href="https://wa.me/6281919206123?text=Halo%20BersihKilat%20Laundry,%20saya%20mau%20order%20Cuci%20Komplit%20Reguler%20perkiraan%203%20kg%20(Estimasi%20Rp%2021.000)." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm py-3.5 px-4 rounded-xl shadow transition">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Kirim Estimasi ke WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alur Order & Testimoni Section -->
+  <section id="cara-order" class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <!-- Cara Order -->
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-sky-600">Praktis Tanpa Keluar Rumah</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">3 Langkah Mudah Order Laundry</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 mb-20">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 relative">
+          <div class="w-10 h-10 rounded-xl bg-sky-600 text-white font-extrabold flex items-center justify-center mb-4">1</div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">Chat WA & Kirim Shareloc</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Klik tombol WhatsApp, pilih paket layanan, lalu kirim titik lokasi rumah atau kos Anda.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 relative">
+          <div class="w-10 h-10 rounded-xl bg-sky-600 text-white font-extrabold flex items-center justify-center mb-4">2</div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">Kurir Jemput & Timbang</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Kurir kami datang menjemput cucian, menimbang langsung di tempat, dan mengirimkan nota digital via WA.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 relative">
+          <div class="w-10 h-10 rounded-xl bg-teal-600 text-white font-extrabold flex items-center justify-center mb-4">3</div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">Diantar Wangi & Rapi</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Cucian selesai dicuci, disetrika uap, dan diantar kembali ke depan pintu Anda. Bayar bisa Tunai atau QRIS.</p>
+        </div>
+      </div>
+
+      <!-- Testimoni -->
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-sky-600">Kata Pelanggan Kami</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Dipercaya Warga Bojonggede & Sekitarnya</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+          <div class="flex items-center gap-1 text-amber-400 mb-3">
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          </div>
+          <p class="text-sm text-slate-600 italic mb-4">"Sangat terbantu sejak ada layanan jemput antar gratis ke Gaperi. Wanginya awet banget di lemari dan baju anak-anak tidak pernah tertukar karena 1 mesin 1 pelanggan."</p>
+          <div>
+            <p class="font-bold text-sm text-slate-900">Ibu Ratna Sari</p>
+            <p class="text-xs text-slate-500">Ibu Rumah Tangga • Perum Gaperi, Bojonggede</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+          <div class="flex items-center gap-1 text-amber-400 mb-3">
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          </div>
+          <p class="text-sm text-slate-600 italic mb-4">"Pulang kerja naik KRL sudah capek banget, tinggal WA kurir langsung jemput malam hari. Paket Express 4 jamnya juga penyelamat pas kemeja kerja lupa dicuci."</p>
+          <div>
+            <p class="font-bold text-sm text-slate-900">Dimas Pratama</p>
+            <p class="text-xs text-slate-500">Karyawan Swasta • Dekat Stasiun Bojonggede</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+          <div class="flex items-center gap-1 text-amber-400 mb-3">
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          </div>
+          <p class="text-sm text-slate-600 italic mb-4">"Harga ramah di kantong anak kos, lipatannya rapi banget tinggal masukin lemari. Adminnya fast response dan bisa bayar pakai QRIS pas diantar."</p>
+          <div>
+            <p class="font-bold text-sm text-slate-900">Nadia Putri</p>
+            <p class="text-xs text-slate-500">Mahasiswi • Jl. Garuda Raya, Bojonggede</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion Section -->
+  <section id="faq" class="py-16 sm:py-20 bg-white border-t border-slate-200/70">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-sky-600">Pertanyaan Umum</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Sering Ditanyakan Pelanggan</h2>
+      </div>
+
+      <div class="space-y-3" id="faq-container">
+        <div class="faq-item active bg-slate-50 border border-slate-200 rounded-2xl px-5">
+          <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between text-left font-bold text-slate-900 text-sm sm:text-base">
+            <span>Berapa minimal order untuk layanan gratis antar-jemput?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-200 shrink-0"></i>
+          </button>
+          <div class="faq-answer text-sm text-slate-600 leading-relaxed">
+            Gratis biaya antar-jemput berlaku untuk order minimal <strong>3 kg</strong> dalam radius 5 km dari outlet kami di Jl. Garuda Raya, Kec. Bojonggede (mencakup Gaperi, sekitar Stasiun Bojonggede, hingga Citayam). Untuk order di bawah 3 kg tetap bisa dijemput dengan biaya kurir ringan Rp 5.000.
+          </div>
+        </div>
+
+        <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl px-5">
+          <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between text-left font-bold text-slate-900 text-sm sm:text-base">
+            <span>Apakah pakaian putih dan berwarna dipisah saat dicuci?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-200 shrink-0"></i>
+          </button>
+          <div class="faq-answer text-sm text-slate-600 leading-relaxed">
+            Ya, tim kami selalu menyortir pakaian putih, pakaian berwarna cerah, dan bahan yang berpotensi luntur sebelum masuk ke mesin cuci. Selain itu, pakaian Anda tidak pernah dicampur dengan milik pelanggan lain.
+          </div>
+        </div>
+
+        <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl px-5">
+          <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between text-left font-bold text-slate-900 text-sm sm:text-base">
+            <span>Metode pembayaran apa saja yang tersedia?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-200 shrink-0"></i>
+          </button>
+          <div class="faq-answer text-sm text-slate-600 leading-relaxed">
+            Pembayaran bisa dilakukan saat cucian diantar (COD/Tunai) maupun non-tunai melalui <strong>QRIS</strong> (mendukung semua e-wallet seperti GoPay, OVO, DANA, ShopeePay, dan Mobile Banking) serta transfer bank.
+          </div>
+        </div>
+
+        <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl px-5">
+          <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between text-left font-bold text-slate-900 text-sm sm:text-base">
+            <span>Bisa request tanpa parfum atau aroma parfum tertentu?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-200 shrink-0"></i>
+          </button>
+          <div class="faq-answer text-sm text-slate-600 leading-relaxed">
+            Tentu bisa. Anda dapat memilih varian aroma (Sakura, Ocean Fresh, Downy Mystique, Baby Soft) atau meminta <em>non-parfum</em> jika memiliki alergi wewangian tertentu. Cukup infokan ke admin saat order via WhatsApp.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 pt-14 pb-24 sm:pb-14">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
+        <div>
+          <div class="flex items-center gap-2.5 mb-4">
+            <div class="w-9 h-9 rounded-xl bg-sky-600 text-white flex items-center justify-center">
+              <i data-lucide="sparkles" class="w-5 h-5"></i>
+            </div>
+            <span class="font-extrabold text-xl text-white">Bersih<span class="text-sky-400">Kilat</span></span>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Layanan laundry kiloan, express, dan satuan terpercaya di Bojonggede. Bersih higienis, wangi tahan lama, dan tepat waktu.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-white text-sm uppercase tracking-wider mb-4">Lokasi & Jam Buka</h3>
+          <ul class="space-y-3 text-sm text-slate-400">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-sky-400 shrink-0 mt-1"></i>
+              <span>Jl. Garuda Raya, Kec. Bojonggede, Kab. Bogor, Jawa Barat</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="clock" class="w-4 h-4 text-sky-400 shrink-0"></i>
+              <span>Setiap Hari: 07.00 – 21.00 WIB</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="phone" class="w-4 h-4 text-sky-400 shrink-0"></i>
+              <a href="https://wa.me/6281919206123" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">+62 819-1920-6123</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-bold text-white text-sm uppercase tracking-wider mb-4">Area Gratis Antar-Jemput</h3>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">
+            Melayani penjemputan gratis radius 5 km meliputi Jl. Garuda Raya, Perum Gaperi, Stasiun Bojonggede, Waringin Jaya, hingga Citayam.
+          </p>
+          <a href="https://maps.google.com/?q=Jl.+Garuda+Raya,+Bojonggede,+Kabupaten+Bogor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-bold text-sky-400 hover:text-sky-300">
+            <i data-lucide="navigation" class="w-4 h-4"></i>
+            <span>Buka Petunjuk Arah di Google Maps &rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-3">
+        <p>&copy; 2026 BersihKilat Laundry Bojonggede. Hak Cipta Dilindungi.</p>
+        <p>Melayani dengan sepenuh hati untuk kenyamanan keluarga Anda.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/6281919206123?text=Halo%20BersihKilat%20Laundry,%20saya%20mau%20tanya%20atau%20pesan%20layanan%20laundry." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp BersihKilat Laundry" class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm px-4 py-3.5 rounded-full shadow-xl shadow-emerald-900/30 hover:scale-105 transition">
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.49 0 .16 5.33.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.57 0 11.9-5.33 11.9-11.9 0-3.18-1.24-6.17-3.46-8.42zM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.46-4.44 9.89-9.88 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+    </svg>
+    <span class="hidden sm:inline">Chat WhatsApp</span>
+  </a>
+
+  <script>
+    // Inisialisasi ikon Lucide
+    lucide.createIcons();
+
+    // Kalkulator Estimasi Biaya
+    const serviceSelect = document.getElementById('calc-service');
+    const weightInput = document.getElementById('calc-weight');
+    const totalDisplay = document.getElementById('calc-total');
+    const deliveryBadge = document.getElementById('calc-delivery-badge');
+    const waBtn = document.getElementById('calc-wa-btn');
+    const btnMinus = document.getElementById('btn-minus');
+    const btnPlus = document.getElementById('btn-plus');
+
+    function formatRupiah(angka) {
+      return 'Rp ' + angka.toLocaleString('id-ID');
+    }
+
+    function updateCalculator() {
+      const pricePerKg = parseInt(serviceSelect.value, 10) || 7000;
+      const serviceName = serviceSelect.options[serviceSelect.selectedIndex].getAttribute('data-name');
+      let weight = parseInt(weightInput.value, 10);
+
+      if (isNaN(weight) || weight < 1) {
+        weight = 1;
+      }
+
+      const total = pricePerKg * weight;
+      totalDisplay.textContent = formatRupiah(total);
+
+      if (weight >= 3) {
+        deliveryBadge.textContent = 'Gratis Ongkir';
+        deliveryBadge.className = 'text-[11px] font-bold bg-teal-100 text-teal-800 px-2.5 py-1 rounded-lg';
+      } else {
+        deliveryBadge.textContent = 'Min. 3 kg Free Ongkir';
+        deliveryBadge.className = 'text-[11px] font-bold bg-amber-100 text-amber-800 px-2.5 py-1 rounded-lg';
+      }
+
+      const message = `Halo BersihKilat Laundry, saya mau pesan layanan *${serviceName}* dengan perkiraan berat *${weight} kg* (Estimasi biaya: *${formatRupiah(total)}*). Mohon info jadwal penjemputannya.`;
+      waBtn.href = `https://wa.me/6281919206123?text=${encodeURIComponent(message)}`;
+    }
+
+    btnMinus.addEventListener('click', () => {
+      const current = parseInt(weightInput.value, 10) || 1;
+      if (current > 1) {
+        weightInput.value = current - 1;
+        updateCalculator();
+      }
+    });
+
+    btnPlus.addEventListener('click', () => {
+      const current = parseInt(weightInput.value, 10) || 1;
+      weightInput.value = current + 1;
+      updateCalculator();
+    });
+
+    serviceSelect.addEventListener('change', updateCalculator);
+    weightInput.addEventListener('input', updateCalculator);
+
+    // Accordion FAQ
+    const faqTriggers = document.querySelectorAll('.faq-trigger');
+    faqTriggers.forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.parentElement;
+        const isActive = item.classList.contains('active');
+
+        document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
+        if (!isActive) {
+          item.classList.add('active');
+        }
+      });
+    });
+
+    // Jalankan kalkulasi awal
+    updateCalculator();
+  </script>
+</body>
+</html>
